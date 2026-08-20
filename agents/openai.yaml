@@ -1,0 +1,13 @@
+interface:
+  display_name: "Engineering Decision Governor"
+  short_description: "Bounded fixes with owner-controlled business decisions"
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "Use $engineering-decision-governor to triage these engineering findings, fix only proven in-scope defects, and escalate genuine owner decisions."
+policy:
+  products:
+  - "chatgpt"
+  - "codex"
+  - "api"
+  - "atlas"
+  allow_implicit_invocation: true
