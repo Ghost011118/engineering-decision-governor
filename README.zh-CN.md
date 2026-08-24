@@ -4,6 +4,8 @@ Engineering Decision Governor 让 AI 编程代理对“已证明、范围内、�
 
 [English](README.md)
 
+[![使用 skills.sh 安装](https://skills.sh/b/ghost011118/engineering-decision-governor)](https://skills.sh/ghost011118/engineering-decision-governor/engineering-decision-governor)
+
 ## 它解决什么问题
 
 编程代理常见两种相反错误：把日常技术实现也丢给所有者选择，或者擅自替所有者决定产品语义和风险。这个技能提供明确的权限边界与可重复的发现分诊流程。

@@ -4,6 +4,8 @@ Engineering Decision Governor lets an AI coding agent act autonomously on proven
 
 [中文说明](README.zh-CN.md)
 
+[![Install with skills.sh](https://skills.sh/b/ghost011118/engineering-decision-governor)](https://skills.sh/ghost011118/engineering-decision-governor/engineering-decision-governor)
+
 ## What it solves
 
 Coding agents often fail in opposite ways: they ask the owner to decide routine implementation details, or they silently make product and risk decisions they do not own. This skill supplies a precise decision boundary and a repeatable triage workflow.
